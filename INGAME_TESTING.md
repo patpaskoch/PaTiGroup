@@ -22,30 +22,58 @@ Neues PaTiGroup (Party Awareness, 2026-10-02). Die IDs `PT-GROUP-001…199` geh�
 
 ## Installation / Laden
 
-- [ ] PT-GROUP-200 Fresh Install aus dem Release-ZIP: genau ein Ordner `PaTiGroup/`, Addon lädt allein
-- [ ] PT-GROUP-201 Alten Ordner `PaTiGroup/` (Marker-Addon) vollständig ersetzt: kein Lua-Fehler, Standard-Einstellungen,
+- [x] PT-GROUP-200 Fresh Install aus dem Release-ZIP: genau ein Ordner `PaTiGroup/`, Addon lädt allein
+  - ✅ VERIFIED 2026-11-24
+  - Owner: auf der Testseite mit „Geht“ bestätigt.
+- [x] PT-GROUP-201 Alten Ordner `PaTiGroup/` (Marker-Addon) vollständig ersetzt: kein Lua-Fehler, Standard-Einstellungen,
   keine alten Marker-Buttons
-- [ ] PT-GROUP-202 PaTiGroup erscheint in der AddOn-Liste mit Beschreibung („Gruppe im Blick: …“)
-- [ ] PT-GROUP-203 Icon in der AddOn-Liste korrekt (Gruppenmotiv), keine weiße oder fehlende Textur
-- [ ] PT-GROUP-204 Login und `/reload` ohne Lua-Fehler
+  - ✅ VERIFIED 2026-11-24
+  - Owner: auf der Testseite mit „Geht“ bestätigt.
+- [x] PT-GROUP-202 PaTiGroup erscheint in der AddOn-Liste mit Beschreibung („Gruppe im Blick: …“)
+  - ✅ VERIFIED 2026-11-24
+  - Owner: auf der Testseite mit „Geht“ bestätigt.
+- [x] PT-GROUP-203 Icon in der AddOn-Liste korrekt (Gruppenmotiv), keine weiße oder fehlende Textur
+  - ✅ VERIFIED 2026-11-25
+  - Owner: auf der Testseite mit „Geht“ bestätigt.
+- [x] PT-GROUP-204 Login und `/reload` ohne Lua-Fehler
+  - ✅ VERIFIED 2026-11-25
+  - Owner: auf der Testseite mit „Geht“ bestätigt.
 - [ ] PT-GROUP-205 `/pg debug`: APIs und pro Gruppenmitglied Rolle, Zustand und Ziel-Token (Ausgabe melden)
 
 ## Fenster
 
-- [ ] PT-GROUP-210 `/pg`, `/ptg`, `/patigroup` und `/pg toggle` blenden das Fenster ein und aus; `/pg show`, `/pg hide`
-- [ ] PT-GROUP-211 Am Header verschieben; Position bleibt nach `/reload`
-- [ ] PT-GROUP-212 Lock/Unlock (••• und `/pg lock` / `unlock`): gesperrt nicht verschiebbar
-- [ ] PT-GROUP-213 Größe (Scale) und Panel-Deckkraft 30–100 % wirken (Deckkraft: nur der Hintergrund)
-- [ ] PT-GROUP-214 ••• → Einklappen: nur der Header bleibt; Ausklappen; bleibt nach `/reload`
-- [ ] PT-GROUP-215 Test Mode `/pg test`: Tank Patrick, Heiler Stefanie, Tankziel mit Totenschädel „Dunkler Kultist“ und Bild (Testmodus: dein eigenes Gesicht),
-  TEST-Badge; keine Rollenzeile
-- [ ] PT-GROUP-216 `/pg reset` setzt die Position zurück; „Standard wiederherstellen“ setzt Einstellungen zurück
-- [ ] PT-GROUP-217 deDE: alle Texte deutsch, keine Schlüsselnamen, nichts abgeschnitten (auch lange Namen); enUS nach
+- [x] PT-GROUP-210 `/pg`, `/ptg`, `/patigroup` und `/pg toggle` blenden das Fenster ein und aus; `/pg show`, `/pg hide`
+  - ✅ VERIFIED 2026-11-25
+  - Owner: auf der Testseite mit „Geht“ bestätigt.
+- [x] PT-GROUP-211 Am Header verschieben; Position bleibt nach `/reload`
+  - ✅ VERIFIED 2026-11-25
+  - Owner: auf der Testseite mit „Geht“ bestätigt.
+- [x] PT-GROUP-212 Lock/Unlock (••• und `/pg lock` / `unlock`): gesperrt nicht verschiebbar
+  - ✅ VERIFIED 2026-11-25
+  - Owner: auf der Testseite mit „Geht“ bestätigt.
+- [x] PT-GROUP-213 Größe (Scale) und Panel-Deckkraft 30–100 % wirken (Deckkraft: nur der Hintergrund)
+  - ✅ VERIFIED 2026-11-25
+  - Owner: auf der Testseite mit „Geht“ bestätigt.
+- [x] PT-GROUP-214 ••• → Einklappen: nur der Header bleibt; Ausklappen; bleibt nach `/reload`
+  - ✅ VERIFIED 2026-11-25
+  - Owner: auf der Testseite mit „Geht“ bestätigt.
+- [ ] PT-GROUP-215 Testmodus: `/pg test` eingeben. Im PaTiGroup-Fenster steht oben „TEST“, als Tank „Patrick“, als
+  Heiler „Stefanie“; darunter „Tankziel“ mit Totenkopf-Zeichen, dem Namen „Dunkler Kultist“ und einem kleinen Bild (im
+  Test das Gesicht deiner eigenen Figur). Nochmal `/pg test` beendet den Test
+  - Owner 2026-11-25: auf der Testseite „Verstehe ich nicht“ → in einfachen Schritten neu formuliert.
+- [x] PT-GROUP-216 `/pg reset` setzt die Position zurück; „Standard wiederherstellen“ setzt Einstellungen zurück
+  - ✅ VERIFIED 2026-11-25
+  - Owner: auf der Testseite mit „Geht“ bestätigt.
+- [x] PT-GROUP-217 deDE: alle Texte deutsch, keine Schlüsselnamen, nichts abgeschnitten (auch lange Namen); enUS nach
   Sprachwahl
+  - ✅ VERIFIED 2026-11-25
+  - Owner: auf der Testseite mit „Geht“ bestätigt.
 
 ## Gruppe
 
-- [ ] PT-GROUP-220 Solo: „Nicht in einer Gruppe“, sonst nichts
+- [x] PT-GROUP-220 Solo: „Nicht in einer Gruppe“, sonst nichts
+  - ✅ VERIFIED 2026-11-25
+  - Owner: auf der Testseite mit „Geht“ bestätigt.
 - [ ] PT-GROUP-221 Gruppe beitreten / verlassen: Anzeige wechselt ohne `/reload`
 - [ ] PT-GROUP-222 Tank wird mit Namen erkannt (Rolle über Rollencheck/Gruppensuche gesetzt)
 - [ ] PT-GROUP-223 Heiler wird mit Namen erkannt
@@ -125,6 +153,10 @@ Neues PaTiGroup (Party Awareness, 2026-10-02). Die IDs `PT-GROUP-001…199` geh�
 
 ## Combined
 
-- [ ] PT-GROUP-250 Zusammen mit allen PaTi-Addons geladen (auch PaTiLead): kein Lua-Fehler, `/pg` antwortet nur PaTiGroup
-- [ ] PT-GROUP-251 PaTiSuite: „Group“ erscheint getrennt von „Lead“; Ein-/Ausblenden wirkt nur auf PaTiGroup; Zustand
+- [x] PT-GROUP-250 Zusammen mit allen PaTi-Addons geladen (auch PaTiLead): kein Lua-Fehler, `/pg` antwortet nur PaTiGroup
+  - ✅ VERIFIED 2026-11-25
+  - Owner: auf der Testseite mit „Geht“ bestätigt.
+- [x] PT-GROUP-251 PaTiSuite: „Group“ erscheint getrennt von „Lead“; Ein-/Ausblenden wirkt nur auf PaTiGroup; Zustand
   bleibt nach `/reload`
+  - ✅ VERIFIED 2026-11-25
+  - Owner: auf der Testseite mit „Geht“ bestätigt.
