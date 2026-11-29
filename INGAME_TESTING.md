@@ -54,9 +54,10 @@ Neues PaTiGroup (Party Awareness, 2026-10-02). Die IDs `PT-GROUP-001…199` geh�
 - [x] PT-GROUP-213 Größe (Scale) und Panel-Deckkraft 30–100 % wirken (Deckkraft: nur der Hintergrund)
   - ✅ VERIFIED 2026-11-25
   - Owner: auf der Testseite mit „Geht“ bestätigt.
-- [x] PT-GROUP-214 ••• → Einklappen: nur der Header bleibt; Ausklappen; bleibt nach `/reload`
+- ~~PT-GROUP-214 ••• → Einklappen: nur der Header bleibt; Ausklappen; bleibt nach `/reload`~~
   - ✅ VERIFIED 2026-11-25
   - Owner: auf der Testseite mit „Geht“ bestätigt.
+  - RETIRED 2026-11-29 – Owner: Einklappen/Ausklappen nicht mehr im •••-Menü, nur über den Pfeil oben rechts (seit 2026-11-25); geprüft durch PT-SUITE-170
 - [ ] PT-GROUP-215 Testmodus: `/pg test` eingeben. Im PaTiGroup-Fenster steht oben „TEST“, als Tank „Patrick“, als
   Heiler „Stefanie“; darunter „Tankziel“ mit Totenkopf-Zeichen, dem Namen „Dunkler Kultist“ und einem kleinen Bild (im
   Test das Gesicht deiner eigenen Figur). Nochmal `/pg test` beendet den Test
